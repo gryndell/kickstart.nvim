@@ -397,35 +397,35 @@ require('lazy').setup({
       vim.o.grepprg = "rg --vimgrep --no-heading --smart-case"
     end
   }, -- loupe
-  {
-    "nvim-tree/nvim-tree.lua",
-    version = "*",
-    lazy = false,
-    dependencies = {
-      "nvim-tree/nvim-web-devicons",
-    },
-    config = function()
-      -- disable netrw at the start
-      vim.g.loaded_netrw = 1
-      vim.g.loaded_netrwPlugin = 1
-      require("nvim-tree").setup ({
-        sort = {
-          sorter = "case_sensitive",
-        },
-        view = {
-          width = 30,
-        },
-        renderer = {
-          group_empty = true,
-        },
-        filters = {
-          dotfiles = true,
-        },
-      })
-      vim.cmd [[ highlight NvimTreeNormal guibg=NONE ]]
-      vim.cmd [[ highlight NvimTreeEndOfBuffer guibg=NONE ]]
-    end,
-  }, -- nvim-tree
+--  {
+--    "nvim-tree/nvim-tree.lua",
+--    version = "*",
+--    lazy = false,
+--    dependencies = {
+--      "nvim-tree/nvim-web-devicons",
+--    },
+--    config = function()
+--      -- disable netrw at the start
+--      vim.g.loaded_netrw = 1
+--      vim.g.loaded_netrwPlugin = 1
+--      require("nvim-tree").setup ({
+--        sort = {
+--          sorter = "case_sensitive",
+--        },
+--        view = {
+--          width = 30,
+--        },
+--        renderer = {
+--          group_empty = true,
+--        },
+--        filters = {
+--          dotfiles = true,
+--        },
+--      })
+--      vim.cmd [[ highlight NvimTreeNormal guibg=NONE ]]
+--      vim.cmd [[ highlight NvimTreeEndOfBuffer guibg=NONE ]]
+--    end,
+--  }, -- nvim-tree
 --  {
 --    'MeanderingProgrammer/markdown.nvim',
 --    main = "render-markdown",

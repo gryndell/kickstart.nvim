@@ -113,11 +113,9 @@ augroup group_progress
   autocmd FileType progress iabbrev cha character
   autocmd FileType progress iabbrev dec decimal
   autocmd FileType progress iabbrev def define
-  autocmd FileType progress iabbrev fun function
   autocmd FileType progress iabbrev ini initial
   autocmd FileType progress iabbrev inp input
   autocmd FileType progress iabbrev int integer
-  autocmd FileType progress iabbrev log logical
   autocmd FileType progress iabbrev mes message
   autocmd FileType progress iabbrev noa no-apply
   autocmd FileType progress iabbrev noe no-error
